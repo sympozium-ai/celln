@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.36](https://github.com/sympozium-ai/celln/compare/v0.5.35...v0.5.36) (2026-12-11)
+
+
+### Features
+
+* **json-harness:** opt-in tool-error answer for over-budget tool calls ([#177](https://github.com/sympozium-ai/celln/issues/177)) ([1c307e5](https://github.com/sympozium-ai/celln/commit/1c307e5569c7be93aa6c17b007c2055cd5e05241))
+
 ## [0.5.35](https://github.com/sympozium-ai/celln/compare/v0.5.34...v0.5.35) (2026-10-28)
 
 
