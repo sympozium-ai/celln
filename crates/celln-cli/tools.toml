@@ -54,7 +54,7 @@ provides = [
 [[image]]
 name = "curl"
 tag = "docker.io/curlimages/curl:latest"
-ref = "docker.io/curlimages/curl@sha256:3fb7e13e5d179a845c97d78204f3f1064d1907037f26a3ebf91710571151fd93"
+ref = "docker.io/curlimages/curl@sha256:7e4453d5b75226300a567e6b7b865d8c0da503d1550bbf5cd57849d69c8d9d4c"
 about = "curl and its TLS stack, musl-linked"
 default = true
 provides = [
@@ -75,7 +75,7 @@ provides = [
 [[image]]
 name = "busybox"
 tag = "docker.io/library/busybox:1.37.0-musl"
-ref = "docker.io/library/busybox@sha256:f6a95d611e0a8780fabdb2aec43e31275b2720dfefa3e41b16835bfc42454478"
+ref = "docker.io/library/busybox@sha256:76e21d467a658d1a75691e72c2d0c093473635a8ae3a8eb4f7bd5b26954d5f7f"
 about = "BusyBox 1.37, one static musl binary carrying the classic Unix text tools"
 provides = [
   { alias = "/bin/busybox", exec = "/bin/busybox" },
