@@ -43,7 +43,7 @@
 [[image]]
 name = "python"
 tag = "docker.io/library/python:3.12-slim"
-ref = "docker.io/library/python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016"
+ref = "docker.io/library/python@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14"
 about = "CPython 3.12 with its own OpenSSL, sqlite and glibc"
 default = true
 provides = [
@@ -75,7 +75,7 @@ provides = [
 [[image]]
 name = "busybox"
 tag = "docker.io/library/busybox:1.37.0-musl"
-ref = "docker.io/library/busybox@sha256:76e21d467a658d1a75691e72c2d0c093473635a8ae3a8eb4f7bd5b26954d5f7f"
+ref = "docker.io/library/busybox@sha256:ab3c17bffe320906cb217e1ef8d840a2c188a4a133b53216f6f10acb6360981d"
 about = "BusyBox 1.37, one static musl binary carrying the classic Unix text tools"
 provides = [
   { alias = "/bin/busybox", exec = "/bin/busybox" },
